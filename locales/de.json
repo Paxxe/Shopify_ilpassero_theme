@@ -901,6 +901,11 @@
           "ship_separately": {
             "many": "Versende sie separat."
           }
+        },
+        "bundle_removal_modal": {
+          "message": {
+            "many": "{{items}} sind Teil von {{bundle}}. Die Bundle-Artikel werden ebenfalls entfernt."
+          }
         }
       },
       "split_delivery": {
