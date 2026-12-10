@@ -900,12 +900,27 @@
           },
           "ship_separately": {
             "many": "Versende sie separat."
+          },
+          "select_location_or_remove_items": {
+            "many": "Wähle eine andere Abholstelle aus oder entferne sie."
+          },
+          "ship_items_separately": {
+            "many": "Versende die Artikel separat"
+          },
+          "select_location_or_ship_separately": {
+            "many": "Wähle eine andere Abholstelle oder versende sie separat."
           }
         },
         "bundle_removal_modal": {
           "message": {
             "many": "{{items}} sind Teil von {{bundle}}. Die Bundle-Artikel werden ebenfalls entfernt."
           }
+        },
+        "available_item_count": {
+          "many": "%{available} Artikel verfügbar auf %{count}"
+        },
+        "available_of_item_count": {
+          "many": "%{available} von %{count} Artikeln"
         }
       },
       "split_delivery": {
@@ -1044,6 +1059,9 @@
           },
           "heading": {
             "many": "Produkte nicht verfügbar"
+          },
+          "heading_no_cart": {
+            "many": "Artikel nicht verfügbar"
           }
         },
         "item_count": {
