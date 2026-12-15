@@ -988,6 +988,11 @@
             "many": "Geben Sie mindestens %{count} Zeichen ein."
           }
         }
+      },
+      "wallets": {
+        "first_shipment_shipping_option": {
+          "many": "Versandkosten: {{options}}"
+        }
       }
     },
     "notices": {
