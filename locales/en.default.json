@@ -1031,6 +1031,11 @@
             "many": "Enter at least %{count} characters."
           }
         }
+      },
+      "wallets": {
+        "first_shipment_shipping_option": {
+          "many": "Shipping options: {{options}}"
+        }
       }
     },
     "notices": {
