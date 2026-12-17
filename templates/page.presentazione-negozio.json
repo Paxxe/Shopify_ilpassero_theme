@@ -11,6 +11,7 @@
   "sections": {
     "main": {
       "type": "page",
+      "disabled": true,
       "settings": {}
     },
     "custom_content_rWKGy3": {
@@ -42,11 +43,47 @@
         "padding_bottom": 0,
         "custom_class": ""
       }
+    },
+    "image_with_text_2_J3zQ7J": {
+      "type": "image-with-text-2",
+      "name": "Image with text overlay",
+      "settings": {
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": true,
+        "bg_position": "center",
+        "image_link": "",
+        "parallax": false,
+        "content_in_container": false,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "medium",
+        "text_color": "white",
+        "title": "",
+        "subtitle": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "sf__btn-primary",
+        "button_size": "",
+        "use_content_above": false,
+        "custom_class": ""
+      }
+    },
+    "custom_liquid_erXa9e": {
+      "type": "custom-liquid",
+      "name": "Custom liquid",
+      "settings": {
+        "custom_liquid": "<br><br>\n<h1 style=\"font-size:29px;\">Abbigliamento curvy e taglie forti a Cento, tra Bologna, Ferrara e Modena</h1>\n<br>\n<h4 style=\"font-size:20px;\">Cerchi un negozio di abbigliamento curvy e taglie forti dove trovare capi moderni, ricercati e adatti al tuo stile?</h4>",
+        "custom_class": ""
+      }
     }
   },
   "order": [
     "main",
     "custom_content_rWKGy3",
-    "17625335159da2842d"
+    "17625335159da2842d",
+    "image_with_text_2_J3zQ7J",
+    "custom_liquid_erXa9e"
   ]
 }
