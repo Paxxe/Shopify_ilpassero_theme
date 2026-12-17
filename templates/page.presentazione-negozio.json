@@ -74,7 +74,59 @@
       "type": "custom-liquid",
       "name": "Custom liquid",
       "settings": {
-        "custom_liquid": "<br><br>\n<h1 style=\"font-size:29px;\">Abbigliamento curvy e taglie forti a Cento, tra Bologna, Ferrara e Modena</h1>\n<br>\n<h4 style=\"font-size:20px;\">Cerchi un negozio di abbigliamento curvy e taglie forti dove trovare capi moderni, ricercati e adatti al tuo stile?</h4>",
+        "custom_liquid": "<br><br>\n<div style=\"padding:0px 20px\">\n<h1 style=\"font-size:25px;\">Abbigliamento curvy e taglie forti a Cento, tra Bologna, Ferrara e Modena</h1>\n<br>\n<h4 style=\"font-size:20px;\">Cerchi un negozio di abbigliamento curvy e taglie forti dove trovare capi moderni, ricercati e adatti al tuo stile?</h4>\n</div>",
+        "custom_class": ""
+      }
+    },
+    "custom_content_tGip6A": {
+      "type": "custom-content",
+      "blocks": {
+        "text_LLmaBx": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "subheading": "",
+            "text": "<p><strong>Il Passero</strong> è un negozio specializzato in abbigliamento taglie comode per uomo e donna, <strong>situato a Cento</strong>, in provincia di <strong>Ferrara</strong>, facilmente raggiungibile anche da <strong>Bologna</strong> e <strong>Modena</strong>.</p><p>La nostra filosofia nasce dalla convinzione che la moda non debba avere limiti di taglia. Selezioniamo collezioni contemporanee, pensate per valorizzare ogni fisicità, senza rinunciare allo stile, alla qualità e al comfort.</p>",
+            "width": "50%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "black",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "sf__btn-primary",
+            "button_size": "",
+            "block_custom_class": ""
+          }
+        },
+        "image_aaTdpc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fsd_0440955b-9abe-47f6-8a18-097db19704f5.png",
+            "link": "",
+            "width": "50%",
+            "alignment": "center",
+            "block_custom_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_LLmaBx",
+        "image_aaTdpc"
+      ],
+      "name": "Custom content",
+      "settings": {
+        "heading": "",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "",
+        "gap": 30,
+        "use_scroll_mobile": false,
+        "gap_mobile": 16,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "custom_class": ""
       }
     }
@@ -84,6 +136,7 @@
     "custom_content_rWKGy3",
     "17625335159da2842d",
     "image_with_text_2_J3zQ7J",
-    "custom_liquid_erXa9e"
+    "custom_liquid_erXa9e",
+    "custom_content_tGip6A"
   ]
 }
